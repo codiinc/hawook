@@ -3,4 +3,4 @@ Allow: /
 Disallow: /dashboard
 Disallow: /api
 
-Sitemap: https://app.hawook.com/sitemap.xml
+Sitemap: https://hawook.com/sitemap.xml
