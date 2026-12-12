@@ -4,7 +4,7 @@ import MarkdownContent from '@/components/MarkdownContent'
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: 'How Hawook collects, uses, and protects your personal data.',
-  alternates: { canonical: 'https://app.hawook.com/privacy' },
+  alternates: { canonical: 'https://hawook.com/privacy' },
 }
 
 const content = `

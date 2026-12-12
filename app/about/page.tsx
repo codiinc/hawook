@@ -4,11 +4,11 @@ import MarkdownContent from '@/components/MarkdownContent'
 export const metadata: Metadata = {
   title: 'About',
   description: 'Independent Phuket property research. No agents. No commissions. No spin. We review freehold developments and tell you what we think.',
-  alternates: { canonical: 'https://app.hawook.com/about' },
+  alternates: { canonical: 'https://hawook.com/about' },
   openGraph: {
     title: 'About Hawook',
     description: 'Independent Phuket property research. No agents. No commissions. No spin.',
-    url: 'https://app.hawook.com/about',
+    url: 'https://hawook.com/about',
   },
 }
 

@@ -6,11 +6,11 @@ import ArticleCard from '@/components/ArticleCard'
 export const metadata: Metadata = {
   title: 'Guides',
   description: 'Area guides and buyer guides for Phuket property.',
-  alternates: { canonical: 'https://app.hawook.com/guides' },
+  alternates: { canonical: 'https://hawook.com/guides' },
   openGraph: {
     title: 'Guides',
     description: 'Area guides and buyer guides for Phuket property.',
-    url: 'https://app.hawook.com/guides',
+    url: 'https://hawook.com/guides',
     siteName: 'Hawook',
     type: 'website',
     locale: 'en_US',

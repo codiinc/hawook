@@ -39,7 +39,7 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ sent: false, reason: 'no_pending_standard_proposals' })
   }
 
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://app.hawook.com'
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://hawook.com'
 
   const proposalItems = proposals.map(p => {
     const fields = Array.isArray(p.fields_changed) ? p.fields_changed as { field: string }[] : []

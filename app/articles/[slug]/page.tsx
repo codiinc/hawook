@@ -5,7 +5,7 @@ import ArticleRenderer from '@/components/ArticleRenderer'
 import { ogImageUrl } from '@/lib/og'
 import type { Project } from '@/lib/types'
 
-const SITE_URL = 'https://app.hawook.com'
+const SITE_URL = 'https://hawook.com'
 
 type Props = { params: Promise<{ slug: string }> }
 

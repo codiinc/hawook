@@ -9,11 +9,11 @@ import type { Project } from '@/lib/types'
 export const metadata: Metadata = {
   title: 'Rawai & Nai Harn — Phuket Property Guide',
   description: 'Independent guide to buying property in Rawai and Nai Harn, southern Phuket. Area overview, honest buyer advice, and our current project coverage.',
-  alternates: { canonical: 'https://app.hawook.com/areas/rawai-nai-harn' },
+  alternates: { canonical: 'https://hawook.com/areas/rawai-nai-harn' },
   openGraph: {
     title: 'Rawai & Nai Harn — Phuket Property Guide',
     description: 'Independent guide to buying property in Rawai and Nai Harn, southern Phuket.',
-    url: 'https://app.hawook.com/areas/rawai-nai-harn',
+    url: 'https://hawook.com/areas/rawai-nai-harn',
   },
 }
 

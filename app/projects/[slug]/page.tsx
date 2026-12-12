@@ -80,11 +80,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: pageTitle,
     description,
-    alternates: { canonical: `https://app.hawook.com/projects/${slug}` },
+    alternates: { canonical: `https://hawook.com/projects/${slug}` },
     openGraph: {
       title: ogTitle,
       description,
-      url: `https://app.hawook.com/projects/${slug}`,
+      url: `https://hawook.com/projects/${slug}`,
       siteName: 'Hawook',
       images: row.cover_image_url
         ? [{ url: row.cover_image_url.replace('/upload/', '/upload/c_fill,g_auto,w_1200,h_630,f_jpg,q_auto/'), width: 1200, height: 630 }]
@@ -252,7 +252,7 @@ export default async function ProjectPage({ params }: Props) {
     '@type': 'RealEstateListing',
     name: projectName,
     description: s('seo_description') ?? hawookIntro?.slice(0, 200),
-    url: `https://app.hawook.com/projects/${slug}`,
+    url: `https://hawook.com/projects/${slug}`,
     image: coverImageUrl,
     address: { '@type': 'PostalAddress', addressLocality: area, addressCountry: 'TH' },
   }
@@ -261,13 +261,13 @@ export default async function ProjectPage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://app.hawook.com' },
-      { '@type': 'ListItem', position: 2, name: 'Projects', item: 'https://app.hawook.com/projects' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://hawook.com' },
+      { '@type': 'ListItem', position: 2, name: 'Projects', item: 'https://hawook.com/projects' },
       {
         '@type': 'ListItem',
         position: 3,
         name: projectName,
-        item: `https://app.hawook.com/projects/${slug}`,
+        item: `https://hawook.com/projects/${slug}`,
       },
     ],
   }

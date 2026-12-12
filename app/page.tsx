@@ -9,11 +9,11 @@ import type { Project } from '@/lib/types'
 export const metadata: Metadata = {
   title: { absolute: 'Hawook — Curated off-plan property in Phuket' },
   description: 'Browse off-plan developments in Phuket with independent pricing, ROI analysis, and area guides — no sales spin.',
-  alternates: { canonical: 'https://app.hawook.com' },
+  alternates: { canonical: 'https://hawook.com' },
   openGraph: {
     title: 'Hawook — Curated off-plan property in Phuket',
     description: 'Browse off-plan developments in Phuket with independent pricing, ROI analysis, and area guides — no sales spin.',
-    url: 'https://app.hawook.com',
+    url: 'https://hawook.com',
     siteName: 'Hawook',
     type: 'website',
     locale: 'en_US',

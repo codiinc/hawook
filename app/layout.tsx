@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: '%s | Hawook',
   },
   description: 'Browse off-plan developments in Phuket with independent pricing, ROI analysis, and area guides — no sales spin.',
-  metadataBase: new URL('https://app.hawook.com'),
+  metadataBase: new URL('https://hawook.com'),
   openGraph: {
     siteName: 'Hawook',
     locale: 'en_US',
@@ -41,7 +41,7 @@ const orgSchema = {
   '@type': 'Organization',
   name: 'Hawook',
   legalName: 'The Chokdee Group Co., Ltd.',
-  url: 'https://app.hawook.com',
+  url: 'https://hawook.com',
   email: 'hello@hawook.com',
   description: 'Independent Phuket property consultancy providing honest, data-driven reviews of off-plan developments in Phuket, Thailand.',
   contactPoint: {

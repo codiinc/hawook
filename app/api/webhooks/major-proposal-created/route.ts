@@ -28,7 +28,7 @@ export async function POST(request: NextRequest) {
     ? fieldsChanged.map(f => String(f.field)).join(', ')
     : (body.update_type as string) ?? 'Update'
 
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://app.hawook.com'
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://hawook.com'
 
   await Promise.allSettled(
     APPROVERS.map(email =>

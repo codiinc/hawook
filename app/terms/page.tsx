@@ -4,7 +4,7 @@ import MarkdownContent from '@/components/MarkdownContent'
 export const metadata: Metadata = {
   title: 'Terms of Service',
   description: 'Terms governing your use of the Hawook platform.',
-  alternates: { canonical: 'https://app.hawook.com/terms' },
+  alternates: { canonical: 'https://hawook.com/terms' },
 }
 
 const content = `

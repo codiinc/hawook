@@ -3,7 +3,7 @@ import { supabaseAdmin } from '@/lib/supabase/admin'
 
 export const revalidate = 3600
 
-const SITE_URL = 'https://app.hawook.com'
+const SITE_URL = 'https://hawook.com'
 
 function escapeXml(str: string): string {
   return str
