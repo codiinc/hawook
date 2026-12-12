@@ -14,11 +14,11 @@ const REDIRECTS: Record<string, string> = {
   '/property/dominion-rawai':
     '/articles/dominion-rawai-editorial-review',
   '/thailand-rent-to-own-property-explained':
-    '/articles/thailand-rent-to-own-property-explained-how-rto-unlocks-buyers-and-protects-developers',
+    '/guides/thailand-rent-to-own-property-explained-how-rto-unlocks-buyers-and-protects-developers',
   '/where-to-buy-property-in-thailand-in-2025-top-locations-compared':
     '/articles/where-to-buy-phuket-area-guide-2026',
   '/buy-property-with-crypto-in-thailand':
-    '/articles/buy-property-with-crypto-in-thailand-without-getting-flagged-or-taxed',
+    '/guides/buy-property-with-crypto-in-thailand-without-getting-flagged-or-taxed',
   '/best-places-to-buy-property-in-thailand-2025-edition':
     '/articles/where-to-buy-phuket-area-guide-2026',
   '/horizontal-condominiums-in-thailand':
@@ -43,7 +43,7 @@ export async function middleware(request: NextRequest) {
   if (dest) {
     const isExternal = dest.startsWith('https://') || dest.startsWith('http://')
     const redirectUrl = isExternal ? dest : new URL(dest, request.url).toString()
-    return NextResponse.redirect(redirectUrl, { status: 301 })
+    return NextResponse.redirect(redirectUrl, 301)
   }
 
   // ── Supabase auth: /dashboard only ───────────────────────────────────────
