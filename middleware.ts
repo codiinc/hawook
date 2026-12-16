@@ -11,17 +11,25 @@ const REDIRECTS: Record<string, string> = {
   // ── Internal 301s ─────────────────────────────────────────────────────────
   '/the-bang-tao-land-seizure-what-you-need-to-know':
     '/articles/bang-tao-land-seizure-phuket',
+  '/the-bang-tao-land-seizure-why-phukets-beach-crackdown-suddenly-feels-different':
+    '/articles/bang-tao-land-seizure-phuket',
   '/property/dominion-rawai':
     '/articles/dominion-rawai-editorial-review',
   '/thailand-rent-to-own-property-explained':
+    '/guides/thailand-rent-to-own-property-explained-how-rto-unlocks-buyers-and-protects-developers',
+  '/thailand-rent-to-own-property-explained-how-rto-unlocks-buyers-and-protects-developers':
     '/guides/thailand-rent-to-own-property-explained-how-rto-unlocks-buyers-and-protects-developers',
   '/where-to-buy-property-in-thailand-in-2025-top-locations-compared':
     '/articles/where-to-buy-phuket-area-guide-2026',
   '/buy-property-with-crypto-in-thailand':
     '/guides/buy-property-with-crypto-in-thailand-without-getting-flagged-or-taxed',
+  '/buy-property-with-crypto-in-thailand-without-getting-flagged-or-taxed':
+    '/guides/buy-property-with-crypto-in-thailand-without-getting-flagged-or-taxed',
   '/best-places-to-buy-property-in-thailand-2025-edition':
     '/articles/where-to-buy-phuket-area-guide-2026',
   '/horizontal-condominiums-in-thailand':
+    '/articles/horizontal-condominiums-thailand-foreign-ownership',
+  '/horizontal-condominiums-in-thailand-how-foreigners-are-legally-titling-houses-under-the-condominium-act':
     '/articles/horizontal-condominiums-thailand-foreign-ownership',
   '/how-to-protect-your-phuket-property-after-the-2026-nominee-crackdown':
     '/articles/thailand-nominee-crackdown-pm-police-briefing-november-2026',
