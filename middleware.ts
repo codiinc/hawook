@@ -54,6 +54,18 @@ const EXACT: Record<string, ExactRule> = {
   '/best-gardening-shops-in-phuket':
     { to: 'https://phuketcommunity.com/stories/gardening-shops-phuket-plants-supplies' },
 
+  // ── B3 / CNT-02 iii: 5 area-guide articles now live at /areas/{slug} ────
+  '/articles/bang-tao-area-guide-property-buyers-2026':
+    { to: '/areas/bang-tao' },
+  '/articles/rawai-nai-harn-area-guide-property-buyers-2026':
+    { to: '/areas/rawai-nai-harn' },
+  '/articles/kamala-area-guide-property-buyers-2026':
+    { to: '/areas/kamala-surin' },
+  '/articles/kata-karon-area-guide-property-buyers-2026':
+    { to: '/areas/kata-karon' },
+  '/articles/phuket-town-area-guide-property-buyers':
+    { to: '/areas/phuket-town' },
+
   // ── SEO-03 §1.3c: 7 high-impression unmapped legacy articles ────────────
   '/what-does-leasehold-mean-in-thailand-for-foreigners':
     { to: '/guides/leasehold-vs-freehold-thailand' },

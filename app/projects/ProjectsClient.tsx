@@ -121,6 +121,20 @@ export default function ProjectsClient({ projects }: { projects: Project[] }) {
 
   return (
     <div style={{ maxWidth: 'var(--container)', margin: '0 auto', padding: '0 var(--gutter)' }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: 'Off-plan property in Phuket',
+        url: 'https://hawook.com/projects',
+      }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home',     item: 'https://hawook.com' },
+          { '@type': 'ListItem', position: 2, name: 'Projects', item: 'https://hawook.com/projects' },
+        ],
+      }) }} />
       <h1 style={{
         fontFamily: 'var(--font-display)',
         fontSize: 'clamp(1.5rem, 3vw, var(--text-display-5))',

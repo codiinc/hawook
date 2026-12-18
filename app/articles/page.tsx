@@ -17,6 +17,24 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title: 'Articles' },
 }
 
+const SITE_URL = 'https://hawook.com'
+
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Articles',
+  url: `${SITE_URL}/articles`,
+}
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home',     item: SITE_URL },
+    { '@type': 'ListItem', position: 2, name: 'Articles', item: `${SITE_URL}/articles` },
+  ],
+}
+
 export default async function ArticlesPage() {
   const { data: articles } = await supabaseAdmin
     .from('blog_articles')
@@ -27,6 +45,8 @@ export default async function ArticlesPage() {
 
   return (
     <main style={{ maxWidth: 'var(--container)', margin: '0 auto', padding: 'var(--space-9) var(--gutter)' }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div style={{ marginBottom: 'var(--space-9)' }}>
         <h1 style={{
           fontFamily: 'var(--font-display)',

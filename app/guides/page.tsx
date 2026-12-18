@@ -46,8 +46,26 @@ export default async function GuidesPage({ searchParams }: Props) {
 
   const { data: guides } = await query
 
+  const SITE_URL = 'https://hawook.com'
+  const collectionSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Guides',
+    url: `${SITE_URL}/guides`,
+  }
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home',   item: SITE_URL },
+      { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL}/guides` },
+    ],
+  }
+
   return (
     <main className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div className="mb-8">
         <h1 className="font-serif text-3xl sm:text-4xl font-medium text-gray-900 mb-3">Guides</h1>
         <p className="text-gray-500 text-lg">Area guides and buyer guides for Phuket property.</p>
