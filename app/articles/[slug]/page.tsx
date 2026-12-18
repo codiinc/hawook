@@ -67,6 +67,7 @@ export default async function ArticlePage({ params }: Props) {
   const article = {
     ...raw,
     author_name: authorRow?.display_name ?? null,
+    byline_slug: raw.byline_slug ?? null,
   }
 
   const articleSchema = {

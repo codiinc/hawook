@@ -3,6 +3,7 @@ import Link from 'next/link'
 import MarkdownContent from '@/components/MarkdownContent'
 import ProjectCard from '@/components/ProjectCard'
 import type { Project } from '@/lib/types'
+import { resolveByline } from '@/lib/byline'
 
 const BLUR_PLACEHOLDER = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY3NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2U1ZTdlYiIvPjwvc3ZnPg=='
 
@@ -27,6 +28,7 @@ export interface ArticleRendererData {
   seo_description: string | null
   related_area_slugs: string[] | null
   author_name?: string | null
+  byline_slug?: string | null
 }
 
 type Props = {
@@ -118,16 +120,20 @@ export default function ArticleRenderer({ article, relatedProjects, isDraftPrevi
             {article.title}
           </h1>
 
-          {article.author_name && (
-            <p style={{
-              fontFamily: 'var(--font-sans)',
-              fontSize: 'var(--text-sm)',
-              color: 'var(--text-secondary)',
-              margin: '0 0 var(--space-4)',
-            }}>
-              By {article.author_name}
-            </p>
-          )}
+          {(() => {
+            const byline = resolveByline(article.byline_slug, article.author_name)
+            if (!byline) return null
+            return (
+              <p style={{
+                fontFamily: 'var(--font-sans)',
+                fontSize: 'var(--text-sm)',
+                color: 'var(--text-secondary)',
+                margin: '0 0 var(--space-4)',
+              }}>
+                {byline.showByPrefix ? `By ${byline.label}` : byline.label}
+              </p>
+            )
+          })()}
 
           {(article.tags ?? []).length > 0 && (
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)' }}>
