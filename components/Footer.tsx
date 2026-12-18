@@ -27,7 +27,7 @@ export default function Footer() {
               color: 'var(--text-on-inverse-muted)',
               lineHeight: 'var(--lh-editorial)',
             }}>
-              Independent Phuket property reviews. No agents. No commissions. No spin.
+              Hawook. Independent always. Trusted Phuket property intelligence.
             </p>
           </div>
 
@@ -109,7 +109,6 @@ export default function Footer() {
           </div>
           <div>
             <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--text-xs)', color: 'var(--navy-500)' }}>The Chokdee Group Co., Ltd. — Trading as Hawook.</p>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--text-xs)', color: 'var(--navy-500)', marginTop: 4 }}>We earn commission from developers, never from buyers.</p>
           </div>
         </div>
       </div>
