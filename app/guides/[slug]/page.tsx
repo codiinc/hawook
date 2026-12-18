@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!data) return {}
 
-  const title = data.seo_title ?? data.title
+  const title = (data.seo_title ?? data.title).replace(/\s*\|\s*Hawook\s*$/i, '')
   const description = data.seo_description ?? (data.body_mdx ?? '').replace(/[#*\[\]]/g, '').slice(0, 155)
   const keywords = Array.isArray(data.seo_keywords) ? data.seo_keywords.join(', ') : undefined
   const image = ogImageUrl(data.hero_image_url)

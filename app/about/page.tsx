@@ -13,8 +13,6 @@ export const metadata: Metadata = {
 }
 
 const content = `
-# About Hawook
-
 We help foreign buyers find the right freehold property in Phuket.
 
 That's a more specific job than it sounds. Most international buyers arrive at Phuket property already overwhelmed — by 500+ active developments, conflicting advice from agents on commission, marketing brochures that say everything is "luxury" and "exclusive," and a legal landscape that's actually navigable but rarely well-explained. By the time they find a project they like, they're usually not sure whether the price is fair, whether the developer can be trusted to deliver, or whether the "guaranteed rental yield" in the brochure is real.
@@ -71,6 +69,17 @@ Business hours: 09:00–18:00 Phuket time, Monday to Saturday
 export default function AboutPage() {
   return (
     <div style={{ maxWidth: 'var(--container-narrow)', margin: '0 auto', padding: 'var(--space-9) var(--gutter)' }}>
+      <h1 style={{
+        fontFamily: 'var(--font-display)',
+        fontSize: 'clamp(1.75rem, 4vw, var(--text-display-4))',
+        fontWeight: 'var(--fw-medium)',
+        color: 'var(--text-brand)',
+        lineHeight: 'var(--lh-title)',
+        letterSpacing: 'var(--tracking-tight)',
+        margin: '0 0 var(--space-6)',
+      }}>
+        About Hawook
+      </h1>
       <MarkdownContent content={content} />
     </div>
   )

@@ -3,13 +3,15 @@ import Link from 'next/link'
 import { supabaseAdmin } from '@/lib/supabase/admin'
 import ArticleCard from '@/components/ArticleCard'
 
+const DESCRIPTION = 'Independent guides to buying Phuket property: ownership structures, taxes, developer due diligence. Written for foreign buyers, no sales spin.'
+
 export const metadata: Metadata = {
   title: 'Guides',
-  description: 'Area guides and buyer guides for Phuket property.',
+  description: DESCRIPTION,
   alternates: { canonical: 'https://hawook.com/guides' },
   openGraph: {
     title: 'Guides',
-    description: 'Area guides and buyer guides for Phuket property.',
+    description: DESCRIPTION,
     url: 'https://hawook.com/guides',
     siteName: 'Hawook',
     type: 'website',

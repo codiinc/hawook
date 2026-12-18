@@ -121,6 +121,18 @@ export default function ProjectsClient({ projects }: { projects: Project[] }) {
 
   return (
     <div style={{ maxWidth: 'var(--container)', margin: '0 auto', padding: '0 var(--gutter)' }}>
+      <h1 style={{
+        fontFamily: 'var(--font-display)',
+        fontSize: 'clamp(1.5rem, 3vw, var(--text-display-5))',
+        fontWeight: 'var(--fw-medium)',
+        color: 'var(--text-brand)',
+        lineHeight: 'var(--lh-title)',
+        letterSpacing: 'var(--tracking-tight)',
+        margin: 'var(--space-8) 0 var(--space-6)',
+      }}>
+        Off-plan property in Phuket
+      </h1>
+
       {/* Sticky filter bar */}
       <div style={{
         position: 'sticky',
