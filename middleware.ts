@@ -66,6 +66,20 @@ const EXACT: Record<string, ExactRule> = {
   '/articles/phuket-town-area-guide-property-buyers':
     { to: '/areas/phuket-town' },
 
+  // ── Short-slug cover: area articles pre-dated the B3 slug rename ────────
+  // These were the slugs Google crawled Dec 12–18 before B3 landed. Both
+  // /articles/* and /guides/* namespaces covered.
+  '/articles/bang-tao-area-guide':    { to: '/areas/bang-tao' },
+  '/articles/rawai-nai-harn':         { to: '/areas/rawai-nai-harn' },
+  '/articles/kamala-surin':           { to: '/areas/kamala-surin' },
+  '/articles/kata-karon':             { to: '/areas/kata-karon' },
+  '/articles/phuket-town':            { to: '/areas/phuket-town' },
+  '/guides/bang-tao-area-guide':      { to: '/areas/bang-tao' },
+  '/guides/rawai-nai-harn':           { to: '/areas/rawai-nai-harn' },
+  '/guides/kamala-surin':             { to: '/areas/kamala-surin' },
+  '/guides/kata-karon':               { to: '/areas/kata-karon' },
+  '/guides/phuket-town':              { to: '/areas/phuket-town' },
+
   // ── SEO-03 §1.3c: 7 high-impression unmapped legacy articles ────────────
   '/what-does-leasehold-mean-in-thailand-for-foreigners':
     { to: '/guides/leasehold-vs-freehold-thailand' },
