@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import CookiePreferencesButton from './CookiePreferencesButton'
 
 export default function Footer() {
   return (
@@ -93,6 +94,7 @@ export default function Footer() {
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
               <li><Link href="/privacy" style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--text-sm)', color: 'var(--text-on-inverse-muted)', textDecoration: 'none' }}>Privacy Policy</Link></li>
               <li><Link href="/terms" style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--text-sm)', color: 'var(--text-on-inverse-muted)', textDecoration: 'none' }}>Terms of Service</Link></li>
+              <li><CookiePreferencesButton /></li>
             </ul>
           </div>
 
